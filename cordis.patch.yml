@@ -1,0 +1,5 @@
+# 中文思考守护：插入一条 Host 插件行。
+# 想改行为时，在本 profile 的 cordis.patch.yml 里按 id 覆盖 config（字段见 README）。
+- insert:
+    - id: reasoning-language-cn
+      name: '@local/dsh-reasoning-language-cn'

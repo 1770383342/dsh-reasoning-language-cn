@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chinese thinking",
+    "description": "Adds a fixed system-prompt instruction so the model reasons in Simplified Chinese from the first step of every session, and queues up to two reminders per turn when a step's thinking drifts into another language. Code, commands, paths, identifiers, quoted blocks, and table rows stay untranslated. Detection is heuristic: long English prose outside code fences may be misjudged, and it governs reasoning only, never the reply. Turn the reference off in Plugins to remove the instruction, the reminders, and the detection."
+  }
+}

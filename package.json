@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-reasoning-language-cn",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Keep model reasoning in Simplified Chinese: a session-wide prompt instruction plus a mid-session reminder when the thinking drifts.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
